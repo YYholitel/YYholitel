@@ -1,4 +1,4 @@
-<img width="265" height="155" alt="image" src="https://github.com/user-attachments/assets/3c1710e6-f040-491f-970d-e9c7d4550398" />## Hi there 👋 I ' m Lihanyao , a sustecher fascinated with AI4s 
+Hi there 👋 I ' m Lihanyao , a sustecher fascinated with AI4s 
 This repository is my unique place to store my notes.
 Every good ideas / recommendations/ corrections are welcome!ww
 
